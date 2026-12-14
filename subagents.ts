@@ -3,7 +3,7 @@ import * as path from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 import type { Message, Model } from "@earendil-works/pi-ai";
-import { StringEnum } from "@earendil-works/pi-ai";
+import { StringEnum } from "./string-enum.ts";
 import {
 	CONFIG_DIR_NAME,
 	truncateHead,

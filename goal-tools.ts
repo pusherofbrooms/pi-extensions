@@ -1,5 +1,5 @@
 import type { ExtensionAPI, ExtensionContext } from "@earendil-works/pi-coding-agent";
-import { StringEnum } from "@earendil-works/pi-ai";
+import { StringEnum } from "./string-enum.ts";
 import { Type } from "typebox";
 import { createStoredGoal } from "./goal-factory.ts";
 import { scaffoldPolicyText } from "./goal-scaffolds.ts";

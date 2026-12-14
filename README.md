@@ -21,7 +21,7 @@ This keeps your own `~/.pi/agent/extensions` directory clean and lets these exte
 
 ## Compatibility and updating
 
-Local validation targets **Pi 1.0.4**. Pi supplies `@earendil-works/pi-ai`, `@earendil-works/pi-coding-agent`, and `typebox` at runtime; their `*` peer ranges follow Pi's packaging contract, not a guarantee of compatibility with every Pi version. Only Defuddle and LinkeDOM are runtime dependencies.
+The development dependencies pin **Pi 1.0.4**. Type checking and tests also pass against **Pi 1.10.0**. Pi supplies `@earendil-works/pi-ai`, `@earendil-works/pi-coding-agent`, and `typebox` at runtime; their `*` peer ranges follow Pi's packaging contract, not a guarantee of compatibility with every Pi version. Only Defuddle and LinkeDOM are runtime dependencies.
 
 ```bash
 pi update git:github.com/pusherofbrooms/pi-extensions
