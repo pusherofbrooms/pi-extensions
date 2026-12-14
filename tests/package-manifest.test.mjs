@@ -22,7 +22,7 @@ test("host packages are peers, never runtime dependencies or bundles", () => {
   }
   for (const name of ["@earendil-works/pi-ai", "@earendil-works/pi-coding-agent", "typebox"]) {
     assert.equal(manifest.peerDependencies[name], "*", name);
-    assert.equal(manifest.devDependencies[name], name === "typebox" ? "^1.3.36" : "1.0.4", name);
+    assert.equal(manifest.devDependencies[name], name === "typebox" ? "^1.3.36" : "1.10.0", name);
   }
 });
 
@@ -31,7 +31,7 @@ test("lockfile matches manifest and pins local Pi validation versions", () => {
     assert.deepEqual(lock.packages[""][field], manifest[field]);
   }
   for (const name of ["@earendil-works/pi-ai", "@earendil-works/pi-coding-agent"]) {
-    assert.equal(lock.packages[`node_modules/${name}`].version, "1.0.4");
+    assert.equal(lock.packages[`node_modules/${name}`].version, manifest.devDependencies[name]);
   }
 });
 
